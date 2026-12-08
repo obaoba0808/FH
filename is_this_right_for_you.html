@@ -14,15 +14,39 @@
   gtag('config', 'AW-7950621899');
   gtag('config', 'AW-18621451073');
 </script>
-<!-- Google Ads conversion: Website page views -->
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
 <script>
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
-      'value': 1.0,
-      'currency': 'USD'
-  });
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
 </script>
-    <title>傳播小姐打工適合我嗎？入行前先評估這8項條件 | 歐巴傳播招募</title>
+<title>傳播小姐打工適合我嗎？入行前先評估這8項條件 | 歐巴傳播招募</title>
     <meta name="description" content="傳播工作適合我嗎？評估自己是否適合從事公關/傳播妹的八大指標：時間彈性、情緒管理能力、社交溝通技巧、形象門檻、收入期待與心理準備完整分析一次看。，立即致電LINE了解">
     <link rel="canonical" href="https://obaoba.online/is_this_right_for_you.html">
     <meta name="robots" content="index, follow">

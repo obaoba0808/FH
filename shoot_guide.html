@@ -14,15 +14,39 @@
   gtag('config', 'AW-7950621899');
   gtag('config', 'AW-18621451073');
 </script>
-<!-- Google Ads conversion: Website page views -->
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
 <script>
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
-      'value': 1.0,
-      'currency': 'USD'
-  });
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
 </script>
-    <title>打槍換人怎麼開口？完整步驟與話術解析 | 歐巴傳播情報</title>
+<title>打槍換人怎麼開口？完整步驟與話術解析 | 歐巴傳播情報</title>
     <meta name="description" content="傳播打槍換人完整攻略手冊：什麼是打槍、看檯注意事項、如何禮貌換人、不滿意時的正當理由。打槍是消費者的正當權利，歐巴傳播保障您的服務品質承諾。，LINE預約享優惠詳情">
     <link rel="canonical" href="https://obaoba.online/shoot_guide.html">
     <meta name="robots" content="index, follow">

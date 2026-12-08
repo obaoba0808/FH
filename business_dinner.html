@@ -13,15 +13,39 @@
   gtag('config', 'AW-7950621899');
   gtag('config', 'AW-18621451073');
 </script>
-<!-- Google Ads conversion: Website page views -->
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
 <script>
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
-      'value': 1.0,
-      'currency': 'USD'
-  });
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
 </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>商務飯局叫什麼樣的女孩？飯局場合傳播妹選擇指南 | 歐巴傳播情報</title>
     <meta name="description" content="飯局妹/傳播公關適合商務應酬場合嗎？公關小姐氣質出眾、應對成熟得體，適合公司春酒、尾牙、商務接待與重要飯局場合。了解飯局禮儀、安排技巧與收費行情指南。，立即致電LINE預約">
     <link rel="canonical" href="https://obaoba.online/business_dinner.html">

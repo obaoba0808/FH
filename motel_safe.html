@@ -36,15 +36,39 @@
   gtag('config', 'AW-7950621899');
   gtag('config', 'AW-18621451073');
 </script>
-<!-- Google Ads conversion: Website page views -->
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
 <script>
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
-      'value': 1.0,
-      'currency': 'USD'
-  });
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
 </script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "汽車旅館叫傳播安全嗎？私密空間派對注意事項", "image": ["https://images.unsplash.com/photo-1566073771251-900c837e5889?w=1200"], "author": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "publisher": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "datePublished": "2024-04-23", "dateModified": "2026-07-15", "mainEntityOfPage": "https://obaoba.online/motel_safe.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "汽車旅館叫傳播安全嗎？私密空間派對注意事項", "image": ["https://images.unsplash.com/photo-1566073771251-900c837e5889?w=1200"], "author": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "publisher": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "datePublished": "2024-04-23", "dateModified": "2026-07-15", "mainEntityOfPage": "https://obaoba.online/motel_safe.html"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://obaoba.online/motel_safe.html#webpage", "url": "https://obaoba.online/motel_safe.html", "name": "汽車旅館叫傳播安全指南｜歐巴傳播", "inLanguage": "zh-TW", "isPartOf": {"@id": "https://obaoba.online/#website"}, "about": {"@id": "https://obaoba.online/#organization"}}</script>
     <!-- Google tag (gtag.js) -->
     
