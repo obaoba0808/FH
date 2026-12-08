@@ -28,14 +28,24 @@
     <meta name="twitter:image" content="https://obaoba.online/images/og-image.jpg">
     
     <!-- GEO 結構化資料：Article + FAQPage -->
-        <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
+        <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion: Website page views -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+      'value': 1.0,
+      'currency': 'USD'
+  });
+</script>
     
 
     <!-- Google Fonts & CDNs -->
@@ -100,20 +110,12 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+
 </head>
 <body class="antialiased selection:bg-neonPink selection:text-white relative">
 <div class="noise-overlay"></div>
     <div id="bg-canvas"></div>
     <div class="lens-flare"></div>
-
 
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單) -->
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單，已移除 glass-panel 避免截斷) -->
@@ -233,8 +235,6 @@
         </div>
     </nav>
 
-
-
     <!-- ========================================== -->
     <!-- 以下區塊為每篇文章需要替換的內容 (HERO + CONTENT) -->
     <!-- ========================================== -->
@@ -327,10 +327,6 @@
     
     
 
-
-
-
-
     <div class="faq-section">
   <h2 class="section-title">常見問題 FAQ</h2>
   <div class="faq-list">
@@ -390,8 +386,6 @@
 
   </div>
 </div>
-
-
 
 <!-- 新手專區：LINE 匿名諮詢 -->
 <section class="py-16 px-6 relative z-10">
@@ -545,14 +539,6 @@
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>

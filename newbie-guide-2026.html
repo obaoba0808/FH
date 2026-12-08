@@ -28,14 +28,24 @@
     <meta name="twitter:image" content="https://obaoba.online/images/hero-newbie-guide.webp">
     
     <!-- GEO 結構化資料：Article + FAQPage -->
-        <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
+        <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion: Website page views -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+      'value': 1.0,
+      'currency': 'USD'
+  });
+</script>
     
 
     <!-- Google Fonts & CDNs -->
@@ -48,7 +58,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
-
 
     <!-- Tailwind Config -->
 
@@ -196,20 +205,12 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+
 </head>
 <body class="antialiased selection:bg-neonPink selection:text-white relative">
 <div class="noise-overlay"></div>
     <div id="bg-canvas"></div>
     <div class="lens-flare"></div>
-
 
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單) -->
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單，已移除 glass-panel 避免截斷) -->
@@ -329,8 +330,6 @@
         </div>
     </nav>
 
-
-
     <!-- ========================================== -->
     <!-- 以下區塊為每篇文章需要替換的內容 (HERO + CONTENT) -->
     <!-- ========================================== -->
@@ -377,7 +376,6 @@
       </div>
       <p style="color: #F5F3FF; font-size: 1.02em; line-height: 1.85; margin: 0;">2026 台北傳播新手攻略：從 LINE @938nzmjr 預約開始，告知場合與預算，公關推薦後到場確認。行情 NT$1,500/小時起（基本保底 2 小時），免訂金、現金結帳。切記絕不事前匯款，保障自身安全。</p>
     </div>
-
 
     <!-- Article Content -->
     <main class="relative z-10 max-w-3xl mx-auto px-6 py-16 article-content">
@@ -751,7 +749,6 @@
 
     </main>
 
-
     <!-- ========================================== -->
     <!-- 以上區塊為每篇文章需要替換的內容 -->
     <!-- ========================================== -->
@@ -789,9 +786,6 @@
      "https://affiliate.klook.com/widget/fetch-iframe-init.js"
      );
     </script>
-
-
-
 
 <!-- 為什麼選擇歐巴傳播 -->
 <section class="py-16 px-6 relative z-10">
@@ -952,11 +946,6 @@
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>

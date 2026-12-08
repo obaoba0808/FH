@@ -4,14 +4,24 @@
     <meta charset="UTF-8">
     <meta name="theme-color" content="#0D0616">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
+    <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion: Website page views -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+      'value': 1.0,
+      'currency': 'USD'
+  });
+</script>
     <title>打槍換人怎麼開口？完整步驟與話術解析 | 歐巴傳播情報</title>
     <meta name="description" content="傳播打槍換人完整攻略手冊：什麼是打槍、看檯注意事項、如何禮貌換人、不滿意時的正當理由。打槍是消費者的正當權利，歐巴傳播保障您的服務品質承諾。，LINE預約享優惠詳情">
     <link rel="canonical" href="https://obaoba.online/shoot_guide.html">
@@ -46,7 +56,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Syncopate:wght@700&display=swap" rel="stylesheet">
     <link href="dist/main.css?v=5" rel="stylesheet">
     <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" defer></script>
-
 
     <style>
         body { background-color: #0D0616; color: #F5F3FF; overflow-x: hidden; }
@@ -97,20 +106,12 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+
 </head>
 <body class="antialiased selection:bg-neonPink selection:text-white relative">
 <div class="noise-overlay"></div>
     <div id="bg-canvas"></div>
     <div class="lens-flare"></div>
-
 
     <!-- Navbar -->
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單，已移除 glass-panel 避免截斷) -->
@@ -230,8 +231,6 @@
         </div>
     </nav>
 
-
-
     <!-- Article Hero -->
     <header class="relative pt-32 pb-20 px-6 z-10 text-center border-b border-white/10">
         <div class="absolute inset-0 z-0">
@@ -249,7 +248,6 @@
     <div class="my-12 rounded-2xl overflow-hidden shadow-2xl">
         <img width="1024" height="1024" src="images/content-shoot-guide.webp" alt="打槍換人流程說明配圖" class="w-full h-auto object-cover" loading="lazy" fetchpriority="low">
     </div>
-
 
         <!-- AI 懶人包 -->
         <div class="glass-panel p-8 rounded-2xl mb-12 border-l-4 border-l-neonPink">
@@ -447,10 +445,6 @@
      );
     </script>
 
-
-
-
-
     <div class="faq-section">
   <h2 class="section-title">常見問題 FAQ</h2>
   <div class="faq-list">
@@ -510,8 +504,6 @@
 
   </div>
 </div>
-
-
 
 <!-- 為什麼選擇歐巴傳播 -->
 <section class="py-16 px-6 relative z-10">
@@ -671,14 +663,6 @@
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>

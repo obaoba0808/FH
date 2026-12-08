@@ -27,14 +27,24 @@
     <meta name="twitter:description" content="傳播互動尺度完整解析，讓你玩得安心不尷尬。">
     <meta name="twitter:image" content="https://obaoba.online/images/og-image.jpg">
     
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
+    <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion: Website page views -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+      'value': 1.0,
+      'currency': 'USD'
+  });
+</script>
     
     <!-- JSON-LD Schema -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "傳播妹可以摸嗎？2026最新互動尺度全解析", "description": "傳播妹可以摸嗎？完整解析台北傳播互動尺度、哪些可以哪些不行、如何禮貌性互動、避免踩雷的秘訣。", "image": "https://obaoba.online/images/interaction-lounge.webp", "datePublished": "2026-06-19", "dateModified": "2026-07-15", "author": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "publisher": {"@type": "Organization", "name": "歐巴傳播", "url": "https://obaoba.online/", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}}</script>
@@ -52,7 +62,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Syncopate:wght@700&display=swap" rel="stylesheet">
     <link href="dist/main.css?v=5" rel="stylesheet">
     <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" defer></script>
-
 
     
     <style>
@@ -110,20 +119,12 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+
 </head>
 <body class="antialiased selection:bg-neonPink selection:text-white relative">
 <div class="noise-overlay"></div>
     <div id="bg-canvas"></div>
     <div class="lens-flare"></div>
-
 
     <!-- Navbar -->
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單，已移除 glass-panel 避免截斷) -->
@@ -243,8 +244,6 @@
         </div>
     </nav>
 
-
-
     <!-- Article Hero -->
     <header class="relative pt-32 pb-20 px-6 z-10 text-center border-b border-white/10">
         <div class="absolute inset-0 z-0">
@@ -271,13 +270,11 @@
       <p style="color: #F5F3FF; font-size: 1.02em; line-height: 1.85; margin: 0;">傳播妹服務尺度因公司與個人而異，歐巴傳播堅持合法、專業、尊重的服務原則。若有特殊需求請事先與公關溝通，由公關與小姐確認後安排，避免現場認知落差。</p>
     </div>
 
-
     <main class="relative z-10 max-w-3xl mx-auto px-6 py-16 article-content">
     <!-- Article Content Image -->
     <div class="my-12 rounded-2xl overflow-hidden shadow-2xl">
         <img width="800" height="600" src="/images/topic-touch.webp" alt="傳播互動界線說明配圖" class="w-full h-auto object-cover" loading="lazy" fetchpriority="low">
     </div>
-
 
         <!-- AI 摘要 -->
         <div class="glass-panel p-8 rounded-2xl mb-12 border-l-4 border-l-neonPink">
@@ -592,8 +589,6 @@
   </div>
 </div>
 
-
-
 <!-- 新手專區：LINE 匿名諮詢 -->
 <section class="py-16 px-6 relative z-10">
     <div class="max-w-3xl mx-auto">
@@ -746,14 +741,6 @@
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>
