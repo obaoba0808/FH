@@ -40,16 +40,49 @@
     <!-- Tailwind CSS -->
     <link href="dist/main.css?v=5" rel="stylesheet">
     
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-534539378');
-    </script>
-    
-    <!-- JSON-LD Schema -->
+    <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
+<script>
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
+</script>
+<!-- JSON-LD Schema -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "傳播妹 vs 酒店小姐差別在哪？2026 最新比較指南", "description": "傳播妹和酒店小姐有什麼不同？從服務內容、收費方式、場合限制、安全隱私到適合對象，一次搞懂兩者差異。", "image": "https://obaoba.online/images/og-image.jpg", "author": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "publisher": {"@type": "Organization", "name": "歐巴傳播", "logo": {"@type": "ImageObject", "url": "https://obaoba.online/images/android-chrome-512x512.png"}, "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "datePublished": "2026-07-22", "dateModified": "2026-07-27", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://obaoba.online/compare-girls.html"}}</script>
     
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://obaoba.online/"}, {"@type": "ListItem", "position": 2, "name": "新手指南", "item": "https://obaoba.online/#guide"}, {"@type": "ListItem", "position": 3, "name": "傳播妹 vs 酒店小姐比較", "item": "https://obaoba.online/compare-girls.html"}]}</script>
@@ -94,14 +127,7 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+
 </head>
 <body class="bg-midnight antialiased selection:bg-neonPink selection:text-white">
 <div class="noise-overlay"></div>
@@ -173,7 +199,7 @@
                                 <span class="text-neonPink mt-0.5">✦</span> 傳播妹 vs 酒店小姐超完整比較！7大面向一次看懂
                             </a>
                             <a href="https://obaoba.online/suitable_female.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
-                                <span class="text-neonPink mt-0.5">✦</span> 公關、保三、VIP等級怎麼分？教你挑選最適合的女伴
+                                <span class="text-neonPink mt-0.5">✦</span> 一般傳播、高級傳播、小局、大局等級怎麼分？教你挑選最適合的女伴
                             </a>
                             <a href="https://obaoba.online/motel_safe.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
                                 <span class="text-neonPink mt-0.5">✦</span> 汽車旅館叫傳播安全嗎？私密空間派對注意事項
@@ -226,12 +252,10 @@
         </div>
     </nav>
 
-
-
     <!-- Hero -->
     <header class="relative pt-32 pb-20 px-6 z-10 text-center border-b border-white/10">
         <div class="absolute inset-0 z-0">
-            <img src="images/card-hotel-vs.webp" alt="傳播妹與酒店小姐比較圖" loading="eager" fetchpriority="high" class="w-full h-full object-cover opacity-20 mix-blend-luminosity"/>
+            <img width="750" height="500" src="/images/topic-taipei-girl.webp" alt="傳播妹與酒店小姐比較圖" loading="eager" fetchpriority="high" class="w-full h-full object-cover opacity-20 mix-blend-luminosity"/>
             <div class="absolute inset-0 bg-gradient-to-t from-midnight to-transparent"></div>
         </div>
         <div class="relative z-10 max-w-4xl mx-auto mt-12">
@@ -242,11 +266,11 @@
     </header>
 
     <main class="relative z-10 max-w-3xl mx-auto px-6 py-16 article-content">
-<div class="my-8 rounded-2xl overflow-hidden"><img src="images/content-ktv-rec.webp" alt="KTV夜生活場合" loading="lazy" fetchpriority="low" class="w-full h-auto object-cover"/></div>
+<div class="my-8 rounded-2xl overflow-hidden"><img width="750" height="500" src="/images/topic-taipei-girl.webp" alt="KTV夜生活場合" loading="lazy" fetchpriority="low" class="w-full h-auto object-cover"/></div>
         <!-- GEO Quick Answer -->
         <div class="glass-panel p-8 rounded-2xl mb-12 border-l-4 border-l-neonPink">
             <div class="!mt-0 !text-xl flex items-center gap-2"><iconify-icon icon="ph:lightning-fill"></iconify-icon> AI 快速解答懶人包</div>
-            <p class="!mb-0 !text-base"><strong>傳播妹跟酒店小姐最大差別？</strong>「場合」和「機動性」。傳播妹可外派到 KTV、夜店、私人派對等任何地點，收費透明（NT$1,200-2,500/小時）；酒店小姐固定在酒店場所，總花費含隱藏費用（NT$5,000-15,000+）。新手建議從傳播妹開始。</p>
+            <p class="!mb-0 !text-base"><strong>傳播妹跟酒店小姐最大差別？</strong>「場合」和「機動性」。傳播妹可外派到 KTV、夜店、私人派對等任何地點，收費透明（NT$1,500-2,500/小時）；酒店小姐固定在酒店場所，總花費含隱藏費用（NT$5,000-15,000+）。新手建議從傳播妹開始。</p>
         </div>
 
         <!-- Comparison Table -->
@@ -262,7 +286,7 @@
                 </thead>
                 <tbody class="text-gray-300">
                     <tr class="border-b border-white/10"><td class="py-3 pr-4 font-medium text-white">服務場所</td><td class="py-3 px-4 text-center">KTV、夜店、飯局、派對、Motel 等任何地點</td><td class="py-3 pl-4 text-center">固定酒店包廂</td></tr>
-                    <tr class="border-b border-white/10"><td class="py-3 pr-4 font-medium text-white">收費方式</td><td class="py-3 px-4 text-center">NT$1,200-2,500/小時，無隱藏費用</td><td class="py-3 pl-4 text-center">檯費+包廂費+少爺費+酒水，NT$5,000-15,000+</td></tr>
+                    <tr class="border-b border-white/10"><td class="py-3 pr-4 font-medium text-white">收費方式</td><td class="py-3 px-4 text-center">NT$1,500-2,500/小時，無隱藏費用</td><td class="py-3 pl-4 text-center">檯費+包廂費+少爺費+酒水，NT$5,000-15,000+</td></tr>
                     <tr class="border-b border-white/10"><td class="py-3 pr-4 font-medium text-white">預約方式</td><td class="py-3 px-4 text-center">LINE / 電話，提前 30 分鐘可預</td><td class="py-3 pl-4 text-center">親自到酒店或透過經紀</td></tr>
                     <tr class="border-b border-white/10"><td class="py-3 pr-4 font-medium text-white">選擇彈性</td><td class="py-3 px-4 text-center">到場前可看照片指定，不滿意可換人</td><td class="py-3 pl-4 text-center">到酒店看檯，選擇受限</td></tr>
                     <tr class="border-b border-white/10"><td class="py-3 pr-4 font-medium text-white">場合適合度</td><td class="py-3 px-4 text-center">商務、派對、KTV、飯局、尾牙春酒</td><td class="py-3 pl-4 text-center">純夜生活，固定場所</td></tr>
@@ -277,9 +301,9 @@
         <div class="step-card">
             <p class="!mb-2"><strong>🔥 傳播妹收費（歐巴傳播）</strong></p>
             <ul class="!mb-0">
-                <li>公關（General）等級：NT$1,200-1,500/小時</li>
-                <li>保三等級：NT$1,500-2,000/小時</li>
-                <li>VIP/Model 等級：NT$2,000-2,500/小時</li>
+                <li>一般傳播：NT$1,500/小時</li>
+                <li>高級傳播：NT$1,800/小時</li>
+                <li>小局：NT$2,000/小時；大局：NT$2,500/小時</li>
                 <li><strong class="text-neonPink">無隱藏費用</strong>，到場滿意才計時</li>
             </ul>
         </div>
@@ -337,7 +361,7 @@
                         <iconify-icon icon="ph:caret-down-bold" class="faq-arrow text-gray-400"></iconify-icon>
                     </summary>
                     <div class="faq-a">
-                        <p>傳播妹通常比較便宜。傳播妹按時計費，每小時 NT$1,200-2,500，無額外隱藏費用；酒店小姐收費包含檯費、包廂費、少爺服務費、酒水等，總花費通常在 NT$5,000-15,000 起跳，隱藏成本高且容易超出預算。</p>
+                        <p>傳播妹通常比較便宜。傳播妹按時計費，每小時 NT$1,500-2,500，無額外隱藏費用；酒店小姐收費包含檯費、包廂費、少爺服務費、酒水等，總花費通常在 NT$5,000-15,000 起跳，隱藏成本高且容易超出預算。</p>
                     </div>
                 </details>
                 <details class="faq-item">
@@ -503,7 +527,7 @@
                         <li><a href="safety_privacy.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 安全與隱私完整指南</a></li>
                         <li><a href="can-touch-guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 互動尺度說明</a></li>
                         <li><a href="shoot_guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 打槍換人完全攻略</a></li>
-                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 公關等級與價格對照</a></li>
+                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 一般傳播與價格對照</a></li>
                         <li><a href="faq-all-in-one.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 常見問題 FAQ</a></li>
                         <li><a href="about-oppa.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 關於歐巴傳播</a></li>
                     </ul>
@@ -535,14 +559,6 @@
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>
@@ -643,7 +659,7 @@
 <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a3cb9778e90ab2f8',t:'MTc4OTY4NDYwNg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"f6b9dfc89a694cb18bd1bdba65df92aa","r":1,"spa":2}' crossorigin="anonymous"></script>
 
     <!-- AEO Answer Schema (auto) -->
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "傳播妹跟酒店小姐最大差別？", "description": "「場合」和「機動性」。傳播妹可外派到 KTV、夜店、私人派對等任何地點，收費透明（NT$1,200-2,500/小時）；酒店小姐固定在酒店場所，總花費含隱藏費用（NT$5,000-15,000+）。新手建議從傳播妹開始。", "mainEntity": {"@type": "Question", "name": "傳播妹跟酒店小姐最大差別？", "acceptedAnswer": {"@type": "Answer", "text": "「場合」和「機動性」。傳播妹可外派到 KTV、夜店、私人派對等任何地點，收費透明（NT$1,200-2,500/小時）；酒店小姐固定在酒店場所，總花費含隱藏費用（NT$5,000-15,000+）。新手建議從傳播妹開始。"}}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "傳播妹跟酒店小姐最大差別？", "description": "「場合」和「機動性」。傳播妹可外派到 KTV、夜店、私人派對等任何地點，收費透明（NT$1,500-2,500/小時）；酒店小姐固定在酒店場所，總花費含隱藏費用（NT$5,000-15,000+）。新手建議從傳播妹開始。", "mainEntity": {"@type": "Question", "name": "傳播妹跟酒店小姐最大差別？", "acceptedAnswer": {"@type": "Answer", "text": "「場合」和「機動性」。傳播妹可外派到 KTV、夜店、私人派對等任何地點，收費透明（NT$1,500-2,500/小時）；酒店小姐固定在酒店場所，總花費含隱藏費用（NT$5,000-15,000+）。新手建議從傳播妹開始。"}}}</script>
 <script>
 (function(){if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}})();
 </script>

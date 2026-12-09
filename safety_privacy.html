@@ -29,17 +29,49 @@
     <meta name="twitter:image" content="https://obaoba.online/images/og-image.jpg">
 
     <!-- Schema.org -->
-        <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
-    
-
-        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
+<script>
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
+</script>
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="manifest" href="site.webmanifest">
@@ -135,20 +167,11 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     })(window, document, "clarity", "script", "ykmbmbct7c");
 </script>
 
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
 </head>
 <body class="antialiased selection:bg-neonPink selection:text-white relative">
 <div class="noise-overlay"></div>
     <div id="bg-canvas"></div>
     <div class="lens-flare"></div>
-
 
     <!-- Navbar -->
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單，已移除 glass-panel 避免截斷) -->
@@ -215,7 +238,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
                                 <span class="text-neonPink mt-0.5">✦</span> 傳播妹 vs 酒店小姐超完整比較！7大面向一次看懂
                             </a>
                             <a href="https://obaoba.online/suitable_female.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
-                                <span class="text-neonPink mt-0.5">✦</span> 公關、保三、VIP等級怎麼分？教你挑選最適合的女伴
+                                <span class="text-neonPink mt-0.5">✦</span> 一般傳播、高級傳播、小局、大局等級怎麼分？教你挑選最適合的女伴
                             </a>
                             <a href="https://obaoba.online/motel_safe.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
                                 <span class="text-neonPink mt-0.5">✦</span> 汽車旅館叫傳播安全嗎？私密空間派對注意事項
@@ -268,12 +291,10 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
         </div>
     </nav>
 
-
-
     <!-- Article Hero -->
     <header class="relative pt-32 pb-20 px-6 z-10 text-center border-b border-white/10">
         <div class="absolute inset-0 z-0">
-            <img src="images/hero-safety.jpg?v=3" loading="eager" fetchpriority="high" alt="叫傳播隱私保護措施" class="w-full h-full object-cover opacity-20 mix-blend-luminosity">
+            <img width="656" height="532" src="images/hero-safety.jpg?v=3" loading="eager" fetchpriority="high" alt="叫傳播隱私保護措施" class="w-full h-full object-cover opacity-20 mix-blend-luminosity">
             <div class="absolute inset-0 bg-gradient-to-t from-midnight to-transparent"></div>
         </div>
         <div class="relative z-10 max-w-4xl mx-auto mt-12">
@@ -301,7 +322,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
         </ul>
 
         <div class="my-10 rounded-2xl overflow-hidden">
-            <img src="images/content-safety.jpg" loading="lazy" fetchpriority="low" alt="傳播公司安全保障制度" class="w-full object-cover">
+            <img width="800" height="600" src="images/content-safety.jpg" loading="lazy" fetchpriority="low" alt="傳播公司安全保障制度" class="w-full object-cover">
         </div>
 
         <h2>二、汽車旅館的隱私保護機制</h2>
@@ -343,7 +364,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
             <li><strong>合法經營保障：</strong> 公司正式登記，絕非地下游擊隊。</li>
         </ul>
 
-
         <h2>五、總結：如何確保叫傳播安全？</h2>
         <p>總結來說，只要遵循以下原則，叫傳播可以非常安全：</p>
         <ul>
@@ -369,7 +389,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
             </div>
         </div>
     </main>
-
 
         <!-- Footer -->
 
@@ -432,8 +451,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
 
   </div>
 </div>
-
-
 
 <!-- 新手專區：LINE 匿名諮詢 -->
 <section class="py-16 px-6 relative z-10">
@@ -555,7 +572,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
                         <li><a href="safety_privacy.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 安全與隱私完整指南</a></li>
                         <li><a href="can-touch-guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 互動尺度說明</a></li>
                         <li><a href="shoot_guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 打槍換人完全攻略</a></li>
-                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 公關等級與價格對照</a></li>
+                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 一般傳播與價格對照</a></li>
                         <li><a href="faq-all-in-one.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 常見問題 FAQ</a></li>
                         <li><a href="about-oppa.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 關於歐巴傳播</a></li>
                     </ul>
@@ -587,14 +604,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>

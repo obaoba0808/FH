@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="theme-color" content="#0D0616">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>板橋傳播公司推薦 2026｜新北板橋、新莊叫傳播妹到府服務｜歐巴傳播</title>
     <meta name="description" content="板橋傳播公司推薦，歐巴傳播提供板橋、新莊、中和到府服務，30分鐘內抵達。專業公關、價格透明，LINE：@938nzmjr 立即預約。">
@@ -144,17 +146,52 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+<!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
+<script>
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
+</script>
 </head>
 <body>
     <div class="container">
+
         <h1>板橋傳播公司｜歐巴傳播 新北到府服務</h1>
     <!-- AEO 快速答案 -->
     <div class="aeo-answer" itemscope itemtype="https://schema.org/Answer" style="max-width: 900px; margin: 28px auto 0; padding: 24px 28px; background: rgba(6, 199, 85, 0.06); border: 1px solid rgba(6, 199, 85, 0.35); border-left: 4px solid #06C755; border-radius: 12px;">
@@ -163,71 +200,98 @@
         <strong style="color: #06C755; font-size: 1.05em; letter-spacing: 0.02em;">快速答案</strong>
         <span style="color: #C9BFE0; font-size: 0.85em; margin-left: 4px;">Quick Answer</span>
       </div>
-      <p style="color: #F5F3FF; font-size: 1.02em; line-height: 1.85; margin: 0;">板橋區傳播服務：板橋交通便利，有多家 KTV 與 Motel，適合傳播聚會。歐巴傳播提供板橋區 24 小時傳播媒合，行情 NT$3,000/2小時起，免訂金、現金結帳。</p>
+      <p style="color: #F5F3FF; font-size: 1.02em; line-height: 1.85; margin: 0;">板橋區傳播服務：板橋車站四鐵共構，新板特區、府中商圈、江子翠一帶 KTV 與汽車旅館密集，是新北舉辦聚會最方便的區域。歐巴傳播提供板橋區 24 小時傳播媒合，行情 NT$1,500/小時起（基本保底 2 小時），免訂金、現金結帳，不滿意可打槍換人。</p>
     </div>
 
-        
-        <p>板橋是新北市最熱鬧的區域，<strong>板橋車站</strong>、<strong>府中商圈</strong>、<strong>新板特區</strong>周邊，歐巴傳播提供專業到府傳播服務。平均 <span class="price">30 分鐘內抵達</span>，讓您的聚會更加精彩。</p>
+        <p>板橋區是新北市的行政與交通核心，板橋車站（高鐵、台鐵、捷運、客運四鐵共構）帶進大量人流。從新板特區、板橋大遠百到府中商圈，KTV、汽車旅館與景觀餐廳一路排開，北至江子翠、南至亞東醫院，都是聚會熱區。</p>
+        <p>歐巴傳播在板橋的到府服務主打「車程短、選擇多」：顧問會依聚會地點安排最近的傳播妹，板橋大道、文化路一段、縣民大道沿線的實測抵達時間約 20-25 分鐘，比從台北市區跨過來更快。</p>
         
         <div class="cta">
-            <h2>立即預約板橋傳播</h2>
-            <a href="https://line.me/R/ti/p/@938nzmjr" onclick="gtag('event','LINE_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','LINE_click');}";if(typeof fbq!=='undefined')fbq('trackCustom','LINE_click');">📱 加 LINE 預約</a>
-            <a href="tel:+886926656666" onclick="gtag('event','phone_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','phone_click');}";if(typeof fbq!=='undefined')fbq('trackCustom','phone_click');">📞 0926-656666</a>
+            <h2>立即預約板橋區傳播</h2>
+            <a href="https://line.me/R/ti/p/@938nzmjr" onclick="gtag('event','LINE_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','LINE_click');}">📱 加 LINE 預約</a>
+            <a href="tel:+886****6666" onclick="gtag('event','phone_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','phone_click');}">📞 0926-656666</a>
         </div>
-        
+
         <h2>板橋區服務範圍</h2>
         <div class="areas">
             <ul>
-                <li>板橋車站、府中商圈</li>
-                <li>新板特區、板橋大遠百</li>
-                <li>江子翠、新埔</li>
-                <li>板橋體育場周邊</li>
-                <li>文化路、中山路沿線</li>
-                <li>新莊、中和（鄰近區域）</li>
+                <li>板橋車站／新板特區</li>
+                <li>府中商圈／林家花園</li>
+                <li>板橋大遠百／捷運亞東醫院站</li>
+                <li>江子翠／新埔</li>
+                <li>大漢溪重劃區／浮洲</li>
+                <li>文化路／中山路／縣民大道沿線</li>
             </ul>
         </div>
-        
-        <h2>板橋傳播價格</h2>
+
+        <h2>板橋區傳播價格</h2>
         <table>
             <tr>
                 <th>等級</th>
-                <th>2小時價格</th>
+                <th>每小時價格</th>
                 <th>特色</th>
             </tr>
-            <tr><td>基礎級</td><td class="price">NT$3,000</td><td>親切活潑，適合一般聚會</td></tr>
-            <tr><td>標準級</td><td class="price">NT$3,600</td><td>外貌氣質佳，互動性強</td></tr>
-            <tr><td>VIP級</td><td class="price">NT$4,000</td><td>頂級外貌，專業禮儀</td></tr>
+            <tr><td>一般傳播</td><td class="price">NT$1,500</td><td>親切活潑，適合一般聚會</td></tr>
+            <tr><td>高級傳播</td><td class="price">NT$1,800</td><td>外貌氣質佳，互動性強</td></tr>
+            <tr><td>小局</td><td class="price">NT$2,000</td><td>外貌氣質出眾，互動得體</td></tr>
+            <tr><td>大局</td><td class="price">NT$2,500</td><td>最高規格，專業禮儀與外型</td></tr>
         </table>
-        <p>板橋區車馬費：NT$300-500（視距離而定）</p>
-        
-        <h2>為什麼選擇歐巴傳播的板橋服務？</h2>
+        <p>板橋區車馬費：NT$300-500（視距離與時段而定；新板特區、板橋車站周邊多數不收）</p>
+
+        <h2>為什麼選擇歐巴傳播的板橋區服務？</h2>
         <ul>
-            <li>✅ <strong>新北覆蓋</strong>：板橋、新莊、中和皆可服務</li>
-            <li>✅ <strong>快速到達</strong>：30分鐘內抵達板橋各區</li>
-            <li>✅ <strong>價格透明</strong>：無隱藏費用</li>
-            <li>✅ <strong>打槍換人</strong>：不滿意可立即更換</li>
-            <li>✅ <strong>隱私保護</strong>：專業保密</li>
+            <li>✅ <strong>四鐵共構</strong>：板橋車站回台北市區最快，續攤、散場都方便</li>
+            <li>✅ <strong>場地密度最高</strong>：新板特區與府中商圈的 KTV、汽車旅館選擇最多</li>
+            <li>✅ <strong>24 小時配合</strong>：可配合板橋夜店與 KTV 的打烊時段</li>
+            <li>✅ <strong>價格透明</strong>：鐘點費固定，無事後加價</li>
+            <li>✅ <strong>打槍換人</strong>：不滿意可立即更換，不收兩次費用</li>
         </ul>
+        <h2>板橋的聚會型態：新板特區、府中與 KTV 一條街</h2>
+        <p>板橋的聚會集中在三個圈。<strong>新板特區</strong>（板橋車站、縣民大道）以商務飯店、百貨與高樓餐廳為主，適合正式飯局與跨縣市出差客；<strong>府中站一帶</strong>是舊市區核心，KTV、餐酒館與小吃密集，是本地續攤主場；<strong>江子翠與新埔</strong>則以住宅與汽車旅館為主，適合低調、不想碰到熟人的局。</p>
+        <p>板橋的優勢是「同一個價錢，場地選擇比台北市區更寬」：同樣預算在板橋比較容易訂到包廂型場地。場合對照請看 <a href="KTV_party.html">KTV 叫傳播</a>、<a href="motel_safe.html">汽車旅館叫傳播</a> 與 <a href="business_dinner.html">飯局公關</a>。</p>
+
+        <h2>從台北市過去，還是在地板橋安排？</h2>
+        <p>兩個做法都可行，差別在時間與費用。<b>在板橋本地安排</b>最省時：板橋車站、府中、江子翠一帶平均 20-30 分鐘可到。<b>從台北市跨區過去</b>也可以，但車程要加 20-30 分鐘，部分情況會酌收車馬費，<b>加價金額一定在下訂時先講清楚</b>，不會到場才說。</p>
+        <p>交通上，板南線（板橋、府中、江子翠、新埔）與環狀線（板橋、板新）在板橋交會，加上台鐵與高鐵板橋站，外地客直接約在車站周邊最不容易出錯。</p>
+
+        <h2>第一次在板橋叫傳播的提醒</h2>
+        <ul>
+            <li><strong>指定集合點比指定地址快</strong>：車站出口、百貨門口這類地標最容易對接。</li>
+            <li><strong>Motel 型聚會先給房型</strong>：房號與房型可提前安排，避免到場空等，見 <a href="motel_safe.html">汽車旅館叫傳播</a>。</li>
+            <li><strong>跨區車馬費先問</strong>：下訂時確認金額，不要到現場才爭執。</li>
+            <li><strong>不合眼緣就換</strong>：<a href="shoot_switch_personnel.html">打槍換人</a> 是標準流程，不額外收費。</li>
+            <li><strong>價格全台一致</strong>：一般 1,500／高級 1,800／小局 2,000／大局 2,500，保底 2 小時，見 <a href="how_much.html">收費行情</a>。</li>
+        </ul>
+
+        <h2>板橋區叫傳播常見問題</h2>
+<h3>Q: 板橋叫傳播多久會到？</h3>
+        <p>A: 板橋車站、新板特區、文化路一帶約 20-30 分鐘；新莊、三重方向約 30-40 分鐘。</p>
         
-        <h2>板橋叫傳播常見問題</h2>
-        <h3>Q: 板橋叫傳播多久會到？</h3>
-        <p>A: 板橋區通常 30 分鐘內抵達，鄰近區域如中和、新莊約 30-40 分鐘。</p>
+        <h3>Q: 板橋有哪些適合聚會的場地？</h3>
+        <p>A: 新板特區的 KTV 與汽車旅館、板橋大遠百周邊的景觀餐廳，以及府中商圈的夜市續攤路線都很熱門。</p>
         
-        <h3>Q: 板橋傳播價格跟台北一樣嗎？</h3>
-        <p>A: 鐘點費相同，但板橋區車馬費可能略高（NT$300-500）。</p>
+        <h3>Q: 板橋傳播價格跟台北市區一樣嗎？</h3>
+        <p>A: 鐘點費完全相同（NT$1,500/小時起，基本保底 2 小時），差別只在車馬費，板橋區約 NT$300-500。</p>
+        
+        <h3>Q: 可以指定汽車旅館嗎？</h3>
+        <p>A: 可以。預約時先告知店名與房型，我們會依地點安排最近的傳播妹，避免到場後空等。</p>
         
         <div class="cta">
-            <h2>立即預約板橋傳播</h2>
+            <h2>立即預約板橋區傳播</h2>
             <p>LINE：@938nzmjr｜電話：0926-656666</p>
-            <a href="https://line.me/R/ti/p/@938nzmjr" onclick="gtag('event','LINE_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','LINE_click');}";if(typeof fbq!=='undefined')fbq('trackCustom','LINE_click');">加 LINE 預約</a>
+            <a href="https://line.me/R/ti/p/@938nzmjr" onclick="gtag('event','LINE_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','LINE_click');}">加 LINE 預約</a>
             <a href="how_much.html">查看完整價格</a>
         </div>
-        
+
+                <h2>板橋叫傳播，這幾頁一起看</h2>
+        <p>板橋的三大聚會圈各有對應：新板特區的商務飯局看 <a href="business_dinner.html">飯局公關</a>；府中站一帶的續攤看 <a href="KTV_party.html">KTV 叫傳播</a>；江子翠、新埔的汽旅型聚會看 <a href="motel_safe.html">汽車旅館叫傳播</a>。包廂與場地比較見 <a href="venue-guide-2026.html">場地挑選指南</a>與 <a href="KTV_recommendations.html">台北 KTV 包廂推薦</a>。</p>
+        <p>費用與台北市一致：<a href="how_much.html">收費行情</a>（一般 1,500／高級 1,800／小局 2,000／大局 2,500，保底 2 小時），四種等級差異見 <a href="companion-levels-2026.html">等級完整說明</a>；指定集合點與房型的技巧見 <a href="booking-guide.html">預約流程</a>，跨區車馬費一定在下訂時先講清楚。</p>
+
         <nav aria-label="相關區域">
             <h3>其他區域傳播服務</h3>
             <a href="taipei-daan.html">大安區傳播</a>
             <a href="taipei-xinyi.html">信義區傳播</a>
-            <a href="index.html">回首頁</a>
+            <a href="/">回首頁</a>
         </nav>
     </div>
     
@@ -238,16 +302,10 @@
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "ykmbmbct7c");
     </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
+    
 
     <!-- AEO Answer Schema -->
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "板橋傳播公司｜歐巴傳播 新北到府服務", "mainEntity": {"@type": "Question", "name": "板橋傳播公司｜歐巴傳播 新北到府服務", "acceptedAnswer": {"@type": "Answer", "text": "板橋區傳播服務：板橋交通便利，有多家 KTV 與 Motel，適合傳播聚會。歐巴傳播提供板橋區 24 小時傳播媒合，行情 NT$3,000/2小時起，免訂金、現金結帳。"}}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "板橋傳播公司｜歐巴傳播 新北到府服務", "mainEntity": {"@type": "Question", "name": "板橋傳播公司｜歐巴傳播 新北到府服務", "acceptedAnswer": {"@type": "Answer", "text": "板橋區傳播服務：板橋車站四鐵共構，新板特區、府中商圈、江子翠一帶 KTV 與汽車旅館密集，是新北舉辦聚會最方便的區域。歐巴傳播提供板橋區 24 小時傳播媒合，行情 NT$1,500/小時起（基本保底 2 小時），免訂金、現金結帳，不滿意可打槍換人。"}}}</script>
     
     <!-- AEO Speakable (AI Overviews / Voice) -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://obaoba.online/taipei-banqiao.html", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".aeo-answer", ".quick-answer", ".glass-panel p", "article p"]}}</script>

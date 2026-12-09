@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
     <meta name="theme-color" content="#0D0616">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>歐巴傳播服務條款 2026｜預約規則、付款方式與權責說明完整規範</title>
   <meta name="description" content="歐巴傳播（obaoba.online）服務條款：明定預約流程、服務內容、付款方式、取消與變更規則、打槍換人機制，以及雙方權利義務與免責範圍，保障消費者與合作據點權益。">
@@ -141,6 +143,48 @@
       h1 { font-size: 1.5rem; }
     }
   </style>
+<!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
+<script>
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
+</script>
 </head>
 <body>
   <div class="container">
@@ -157,7 +201,6 @@
       </div>
       <p style="color: #F5F3FF; font-size: 1.02em; line-height: 1.85; margin: 0;">歐巴傳播服務條款：使用本網站即表示您同意服務條款。我們提供合法、透明的傳播媒合服務，並保留修改條款之權利。</p>
     </div>
-
 
     <p>歡迎來到 ObaOba。請在使用本網站（https://obaoba.online/）前仔細閱讀以下服務條款。當您造訪或使用本網站，即表示您同意受本條款之約束。如果您不同意本條款的任何部分，請立即停止使用本網站。</p>
 
@@ -190,7 +233,7 @@
 
     <h2>八、聯絡我們</h2>
     <p>如對本服務條款有任何疑問，請透過以下方式與我們聯繫：</p>
-    <p>電子郵件：<a href="mailto:ilohas6868@gmail.com">ilohas6868@gmail.com</a></p>
+    <p>電子郵件：請用 LINE <strong>@938nzmjr</strong> 或電話 <strong>0926-656666</strong> 聯繫（官方主聯絡方式），我們會在營業時間內回覆。</p>
 
     <footer>
       © 2026 ObaOba. All rights reserved.
@@ -205,5 +248,38 @@
 <script>
 (function(){if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}})();
 </script>
+<!-- ===== 台北傳播 熱門搜尋導覽（全站共用）===== -->
+<section style="background:#0D0616;border-top:1px solid rgba(123,44,255,.28);padding:26px 18px 30px;">
+  <div style="max-width:1100px;margin:0 auto;">
+    <p style="margin:0 0 12px;font-size:12px;letter-spacing:.18em;color:#A78BFA;font-weight:700;">台北傳播 熱門搜尋</p>
+    <nav style="display:flex;flex-wrap:wrap;gap:8px 18px;line-height:1.9;">
+      <a href="/" style="color:#C4B5FD;font-size:13px;text-decoration:none;">台北傳播</a>
+      <a href="compare-girls.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播妹</a>
+      <a href="booking-guide.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">叫傳播</a>
+      <a href="KTV_party.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">KTV叫傳播</a>
+      <a href="motel_safe.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">汽車旅館叫傳播</a>
+      <a href="one_by_one.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">一個人叫傳播</a>
+      <a href="taipei_agency_guide.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播公司推薦</a>
+      <a href="how_much.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播收費行情</a>
+      <a href="suitable_female.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播小姐</a>
+      <a href="/" style="color:#C4B5FD;font-size:13px;text-decoration:none;">台北傳播妹</a>
+      <a href="can-touch-guide.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播可以摸嗎</a>
+      <a href="is_this_right_for_you.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播好玩嗎</a>
+      <a href="shoot_switch_personnel.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">打槍換人</a>
+      <a href="legality-guide.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">八大行業</a>
+      <a href="how_much.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播妹多少錢</a>
+      <a href="about-oppa.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播公司</a>
+      <a href="how_much.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">叫傳播多少錢</a>
+      <a href="recruitment.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">傳播小姐工作內容</a>
+      <a href="/" style="color:#C4B5FD;font-size:13px;text-decoration:none;">叫傳播電話</a>
+      <a href="how-to-choose-right-companion.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">怎麼挑傳播小姐</a>
+      <a href="venue-guide-2026.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">場地挑選指南</a>
+      <a href="taipei-xinyi.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">信義區叫傳播</a>
+      <a href="taipei-daan.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">大安區叫傳播</a>
+      <a href="taipei-banqiao.html" style="color:#C4B5FD;font-size:13px;text-decoration:none;">板橋叫傳播</a>
+      <div style="margin-top:16px;"><a href="https://line.me/R/ti/p/@938nzmjr" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(90deg,#7B2CFF,#FF2DAF);color:#fff;font-size:13px;font-weight:700;padding:9px 20px;border-radius:999px;text-decoration:none;">立即預約 →</a></div>
+    </nav>
+  </div>
+</section>
 </body>
 </html>

@@ -27,16 +27,49 @@
     <meta name="twitter:description" content="傳播互動尺度完整解析，讓你玩得安心不尷尬。">
     <meta name="twitter:image" content="https://obaoba.online/images/og-image.jpg">
     
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
-    
-    <!-- JSON-LD Schema -->
+    <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
+<script>
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
+</script>
+<!-- JSON-LD Schema -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "傳播妹可以摸嗎？2026最新互動尺度全解析", "description": "傳播妹可以摸嗎？完整解析台北傳播互動尺度、哪些可以哪些不行、如何禮貌性互動、避免踩雷的秘訣。", "image": "https://obaoba.online/images/interaction-lounge.webp", "datePublished": "2026-06-19", "dateModified": "2026-07-15", "author": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "publisher": {"@type": "Organization", "name": "歐巴傳播", "url": "https://obaoba.online/", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://obaoba.online/can-touch-guide.html#webpage", "url": "https://obaoba.online/can-touch-guide.html", "name": "傳播互動尺度說明｜歐巴傳播", "inLanguage": "zh-TW", "isPartOf": {"@id": "https://obaoba.online/#website"}, "about": {"@id": "https://obaoba.online/#organization"}}</script>
     
@@ -52,7 +85,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Syncopate:wght@700&display=swap" rel="stylesheet">
     <link href="dist/main.css?v=5" rel="stylesheet">
     <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" defer></script>
-
 
     
     <style>
@@ -110,20 +142,12 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+
 </head>
 <body class="antialiased selection:bg-neonPink selection:text-white relative">
 <div class="noise-overlay"></div>
     <div id="bg-canvas"></div>
     <div class="lens-flare"></div>
-
 
     <!-- Navbar -->
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單，已移除 glass-panel 避免截斷) -->
@@ -190,7 +214,7 @@
                                 <span class="text-neonPink mt-0.5">✦</span> 傳播妹 vs 酒店小姐超完整比較！7大面向一次看懂
                             </a>
                             <a href="https://obaoba.online/suitable_female.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
-                                <span class="text-neonPink mt-0.5">✦</span> 公關、保三、VIP等級怎麼分？教你挑選最適合的女伴
+                                <span class="text-neonPink mt-0.5">✦</span> 一般傳播、高級傳播、小局、大局等級怎麼分？教你挑選最適合的女伴
                             </a>
                             <a href="https://obaoba.online/motel_safe.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
                                 <span class="text-neonPink mt-0.5">✦</span> 汽車旅館叫傳播安全嗎？私密空間派對注意事項
@@ -243,12 +267,10 @@
         </div>
     </nav>
 
-
-
     <!-- Article Hero -->
     <header class="relative pt-32 pb-20 px-6 z-10 text-center border-b border-white/10">
         <div class="absolute inset-0 z-0">
-            <img loading="eager" fetchpriority="high" src="images/interaction-lounge.webp" alt="傳播妹可以摸嗎？互動尺度全解析" class="w-full h-full object-cover opacity-30 mix-blend-luminosity">
+            <img width="800" height="600" loading="eager" fetchpriority="high" src="/images/topic-touch.webp" alt="傳播妹可以摸嗎？互動尺度全解析" class="w-full h-full object-cover opacity-30 mix-blend-luminosity">
             <div class="absolute inset-0 bg-gradient-to-t from-midnight to-transparent"></div>
         </div>
         <div class="relative z-10 max-w-4xl mx-auto mt-12">
@@ -271,13 +293,11 @@
       <p style="color: #F5F3FF; font-size: 1.02em; line-height: 1.85; margin: 0;">傳播妹服務尺度因公司與個人而異，歐巴傳播堅持合法、專業、尊重的服務原則。若有特殊需求請事先與公關溝通，由公關與小姐確認後安排，避免現場認知落差。</p>
     </div>
 
-
     <main class="relative z-10 max-w-3xl mx-auto px-6 py-16 article-content">
     <!-- Article Content Image -->
     <div class="my-12 rounded-2xl overflow-hidden shadow-2xl">
-        <img src="images/content-can-touch.webp" alt="can-touch-guide - 文章内容配图" class="w-full h-auto object-cover" loading="lazy" fetchpriority="low">
+        <img width="800" height="600" src="/images/topic-touch.webp" alt="傳播互動界線說明配圖" class="w-full h-auto object-cover" loading="lazy" fetchpriority="low">
     </div>
-
 
         <!-- AI 摘要 -->
         <div class="glass-panel p-8 rounded-2xl mb-12 border-l-4 border-l-neonPink">
@@ -523,7 +543,7 @@
                     <h3 class="font-bold text-lg mb-2">安全隱私</h3>
                     <p class="text-textGray text-sm">保護自己必備</p>
                 </a>
-                <a href="index.html" class="glass-panel p-6 rounded-2xl hover:scale-105 transition-transform duration-300">
+                <a href="/" class="glass-panel p-6 rounded-2xl hover:scale-105 transition-transform duration-300">
                     <div class="text-4xl mb-4">🏠</div>
                     <h3 class="font-bold text-lg mb-2">回到首頁</h3>
                     <p class="text-textGray text-sm">查看最新情報</p>
@@ -591,8 +611,6 @@
 
   </div>
 </div>
-
-
 
 <!-- 新手專區：LINE 匿名諮詢 -->
 <section class="py-16 px-6 relative z-10">
@@ -714,7 +732,7 @@
                         <li><a href="safety_privacy.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 安全與隱私完整指南</a></li>
                         <li><a href="can-touch-guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 互動尺度說明</a></li>
                         <li><a href="shoot_guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 打槍換人完全攻略</a></li>
-                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 公關等級與價格對照</a></li>
+                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 一般傳播與價格對照</a></li>
                         <li><a href="faq-all-in-one.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 常見問題 FAQ</a></li>
                         <li><a href="about-oppa.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 關於歐巴傳播</a></li>
                     </ul>
@@ -746,14 +764,6 @@
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>

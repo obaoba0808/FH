@@ -494,15 +494,49 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "ykmbmbct7c");
 </script>
-<!-- Google Analytics 4 -->
+<!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
 </script>
-    <!-- Meta Pixel Code -->
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
+<script>
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
+</script>
+<!-- Meta Pixel Code -->
     <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -519,22 +553,15 @@
     src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
+
 </head>
 <body>
     <!-- 導航列 -->
     <nav>
         <div class="nav-container">
-            <a href="index.html" class="logo">歐巴傳播</a>
+            <a href="/" class="logo">歐巴傳播</a>
             <ul class="nav-menu">
-                <li><a href="index.html">首頁</a></li>
+                <li><a href="/">首頁</a></li>
                 <li class="dropdown">
                     <a href="#">情報特搜 ▼</a>
                     <div class="dropdown-content">
@@ -562,7 +589,7 @@
 
     <!-- HERO 區 -->
     <section class="hero">
-        <img src="images/hero-safety-guide-2026.jpg?v=3" alt="叫傳播安全嗎 - 2026防騙指南">
+        <img width="1280" height="896" src="images/hero-safety-guide-2026.jpg?v=3" alt="叫傳播安全嗎 - 2026防騙指南">
         <div class="hero-content">
             <h1>叫傳播安全嗎？<br>2026新手必看防騙指南！</h1>
             <p class="subtitle">專家揭露業界真相，教你避開黑心業者陷阱</p>
@@ -580,7 +607,6 @@
       </div>
       <p style="color: #F5F3FF; font-size: 1.02em; line-height: 1.85; margin: 0;">叫傳播本身是合法的休閒娛樂服務。只要透過歐巴傳播等合法管道、確認費用明細、不事前匯款，並注意場地安全與個人隱私保護，就能大幅降低風險。牢記「不貪小便宜、不匯款、不曝光」三原則最安全。</p>
     </div>
-
 
     <!-- 主要內容 -->
     <div class="container">
@@ -616,7 +642,7 @@
             <p>從不明來源、私人帳號、未認證的平台預約...這些<strong>沒有第三方保障的管道</strong>，一旦出問題往往求償無門。選擇有口碑、有實體據點的業者更有保障。</p>
 
             <div class="content-image">
-                <img src="images/content-safety-guide-2026.jpg" alt="傳播安全指南 - 選擇可靠的傳播公司">
+                <img width="1200" height="800" src="images/content-safety-guide-2026.jpg" alt="傳播安全指南 - 選擇可靠的傳播公司">
                 <div class="image-caption">選擇安全可靠的傳播公司，是保護自己的第一步</div>
             </div>
 
@@ -823,8 +849,8 @@
         <p style="color:#fff;font-size:16px;font-weight:700;margin-bottom:8px;">歐巴傳播</p>
         <p>服務專線：<a href="tel:+886926656666" style="color:#06C755;text-decoration:none;" onclick="gtag('event','phone_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','phone_click');}";if(typeof fbq!=='undefined')fbq('trackCustom','phone_click');">0926-656-666</a> ｜ LINE：<a href="https://line.me/R/ti/p/@938nzmjr" target="_blank" rel="noopener noreferrer" style="color:#06C755;text-decoration:none;" onclick="gtag('event','LINE_click',{'event_category':'CTA'});if(typeof fbq!=='undefined'){fbq('trackCustom','LINE_click');}";if(typeof fbq!=='undefined')fbq('trackCustom','LINE_click');">@938nzmjr</a></p>
         <p>服務區域：台北市・新北市（大台北地區）｜營業時間：24 小時</p>
-        <p><a href="index.html" style="color:#aaa;text-decoration:none;">首頁</a> ｜ <a href="how_much.html" style="color:#aaa;text-decoration:none;">收費行情</a> ｜ <a href="faq-all-in-one.html" style="color:#aaa;text-decoration:none;">常見問題</a> ｜ <a href="legality-guide.html" style="color:#aaa;text-decoration:none;">合法性說明</a></p>
-        <nav aria-label="網站導覽" class="mb-4"><div class="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs"><a href="index.html" class="text-gray-400 hover:text-white transition-colors">首頁</a><span class="text-gray-600">·</span><a href="how_much.html" class="text-gray-400 hover:text-white transition-colors">收費行情</a><span class="text-gray-600">·</span><a href="first_time_called.html" class="text-gray-400 hover:text-white transition-colors">新手指南</a><span class="text-gray-600">·</span><a href="KTV_recommendations.html" class="text-gray-400 hover:text-white transition-colors">KTV推薦</a><span class="text-gray-600">·</span><a href="motel_safe.html" class="text-gray-400 hover:text-white transition-colors">Motel指南</a><span class="text-gray-600">·</span><a href="safety_privacy.html" class="text-gray-400 hover:text-white transition-colors">安全隱私</a><span class="text-gray-600">·</span><a href="faq-all-in-one.html" class="text-gray-400 hover:text-white transition-colors">常見問題</a><span class="text-gray-600">·</span><a href="about-oppa.html" class="text-gray-400 hover:text-white transition-colors">關於我們</a></div></nav><p style="margin-top:16px;">© 2024-2026 歐巴傳播 All Rights Reserved</p>
+        <p><a href="/" style="color:#aaa;text-decoration:none;">首頁</a> ｜ <a href="how_much.html" style="color:#aaa;text-decoration:none;">收費行情</a> ｜ <a href="faq-all-in-one.html" style="color:#aaa;text-decoration:none;">常見問題</a> ｜ <a href="legality-guide.html" style="color:#aaa;text-decoration:none;">合法性說明</a></p>
+        <nav aria-label="網站導覽" class="mb-4"><div class="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs"><a href="/" class="text-gray-400 hover:text-white transition-colors">首頁</a><span class="text-gray-600">·</span><a href="how_much.html" class="text-gray-400 hover:text-white transition-colors">收費行情</a><span class="text-gray-600">·</span><a href="first_time_called.html" class="text-gray-400 hover:text-white transition-colors">新手指南</a><span class="text-gray-600">·</span><a href="KTV_recommendations.html" class="text-gray-400 hover:text-white transition-colors">KTV推薦</a><span class="text-gray-600">·</span><a href="motel_safe.html" class="text-gray-400 hover:text-white transition-colors">Motel指南</a><span class="text-gray-600">·</span><a href="safety_privacy.html" class="text-gray-400 hover:text-white transition-colors">安全隱私</a><span class="text-gray-600">·</span><a href="faq-all-in-one.html" class="text-gray-400 hover:text-white transition-colors">常見問題</a><span class="text-gray-600">·</span><a href="about-oppa.html" class="text-gray-400 hover:text-white transition-colors">關於我們</a></div></nav><p style="margin-top:16px;">© 2024-2026 歐巴傳播 All Rights Reserved</p>
         <p>本站內容僅供參考，實際服務請以現場為主</p>
     </footer>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"f6b9dfc89a694cb18bd1bdba65df92aa","r":1,"spa":2}' crossorigin="anonymous"></script>

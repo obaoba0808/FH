@@ -26,15 +26,49 @@
     <meta name="twitter:title" content="汽車旅館叫傳播安全嗎？私密空間派對注意事項 | 歐巴傳播情報">
     <meta name="twitter:description" content="汽車旅館叫傳播首選指南！解析汽旅派對的隱私優勢、安全機制與叫車流程，歐巴傳播保障雙方安全，為您打造完美私密空間派對。">
     <meta name="twitter:image" content="https://obaoba.online/images/og-image.jpg">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-534539378');
-    </script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "汽車旅館叫傳播安全嗎？私密空間派對注意事項", "image": ["https://images.unsplash.com/photo-1566073771251-900c837e5889?w=1200"], "author": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "publisher": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "datePublished": "2024-04-23", "dateModified": "2026-07-15", "mainEntityOfPage": "https://obaoba.online/motel_safe.html"}</script>
+    <!-- Google tag (gtag.js) — 單一載入，多組 config（GA4 + Google Ads） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-534539378"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-534539378');
+  gtag('config', 'AW-7950621899');
+  gtag('config', 'AW-18621451073');
+</script>
+<!-- Google Ads conversion（精準版：成交意圖頁 or LINE/電話點擊，每 session 最多 1 次） -->
+<script>
+(function(){
+  var KEY='obaoba_aw_conv';
+  function fired(){ try { return sessionStorage.getItem(KEY)==='1'; } catch(e){ return false; } }
+  function conv(){
+    if (fired()) return;
+    try { sessionStorage.setItem(KEY,'1'); } catch(e){}
+    if (typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18621451073/hwoKCJOyv8cdEMGWs69F',
+        'value':1.0,
+        'currency':'USD'
+      });
+    }
+  }
+  // 1) 成交意圖頁面：預約流程 + 三個地區頁
+  if (/^\/(booking-guide|taipei-xinyi|taipei-daan|taipei-banqiao)\.html$/.test(location.pathname)) conv();
+  // 2) 任何頁面：點 LINE 或電話
+  document.addEventListener('click', function(e){
+    var el = e.target;
+    while (el && el !== document.body) {
+      if (el.tagName === 'A') {
+        var h = el.getAttribute('href') || '';
+        if (h.indexOf('tel:') === 0 || h.indexOf('line.me') > -1) { conv(); }
+        break;
+      }
+      el = el.parentNode;
+    }
+  }, true);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "汽車旅館叫傳播安全嗎？私密空間派對注意事項", "image": ["https://images.unsplash.com/photo-1566073771251-900c837e5889?w=1200"], "author": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "publisher": {"@type": "Organization", "name": "歐巴傳播", "telephone": "+886926656666", "sameAs": ["https://line.me/ti/p/~938nzmjr", "https://www.google.com/maps/search/?api=1&query=%E6%AD%90%E5%B7%B4%E5%82%B3%E6%92%AD"]}, "datePublished": "2024-04-23", "dateModified": "2026-07-15", "mainEntityOfPage": "https://obaoba.online/motel_safe.html"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://obaoba.online/motel_safe.html#webpage", "url": "https://obaoba.online/motel_safe.html", "name": "汽車旅館叫傳播安全指南｜歐巴傳播", "inLanguage": "zh-TW", "isPartOf": {"@id": "https://obaoba.online/#website"}, "about": {"@id": "https://obaoba.online/#organization"}}</script>
     <!-- Google tag (gtag.js) -->
     
@@ -50,8 +84,6 @@
     <link href="dist/main.css?v=5" rel="stylesheet">
     
     <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" defer></script>
-
-
 
     <!-- Tailwind Config -->
 
@@ -75,7 +107,7 @@
         .article-content strong { color: #fff; font-weight: bold; box-shadow: inset 0 -10px 0 rgba(123, 44, 255, 0.4); }
     </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Motel 場合叫傳播安全嗎？", "acceptedAnswer": {"@type": "Answer", "text": "選擇信譽良好的 Motel（如休息 4 小時計費的正規汽旅），並告知親友行程，是安全的基本原則。歐巴傳播的公關均為公司正式合作，有紀錄可查。"}}, {"@type": "Question", "name": "Motel 費用怎麼計算？", "acceptedAnswer": {"@type": "Answer", "text": "Motel 休息費用由您負擔（通常 4 小時 NT$800–2,000，依等級），公關鐘點費 NT$1,200–2,500/小時另計。請在預約前確認所有費用。"}}, {"@type": "Question", "name": "Motel 裡可以抽菸或喝酒嗎？", "acceptedAnswer": {"@type": "Answer", "text": "大多數 Motel 室內禁止吸菸（含電子菸），喝酒需適量。正規 Motel 有消防法規限制，請遵守現場規定。"}}, {"@type": "Question", "name": "萬一在 Motel 發生糾紛怎麼辦？", "acceptedAnswer": {"@type": "Answer", "text": "立即聯繫歐巴傳播客服（LINE: @938nzmjr），公司會第一時間介入處理。嚴重情況請撥打 110 報警。"}}, {"@type": "Question", "name": "Motel 的隱私保障如何？", "acceptedAnswer": {"@type": "Answer", "text": "Motel 為獨立封閉空間，隱私性高於飯店。汽車旅館更是完全自助 check-in，無需面對櫃台，隱私保障最佳。"}}, {"@type": "Question", "name": "Motel 場合需要注意什麼禮節？", "acceptedAnswer": {"@type": "Answer", "text": "尊重公關的空間與意願，不要做出未經同意的肢體接觸。離開時將房間恢复基本整潔，這是基本的社交禮儀。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Motel 場合叫傳播安全嗎？", "acceptedAnswer": {"@type": "Answer", "text": "選擇信譽良好的 Motel（如休息 4 小時計費的正規汽旅），並告知親友行程，是安全的基本原則。歐巴傳播的公關均為公司正式合作，有紀錄可查。"}}, {"@type": "Question", "name": "Motel 費用怎麼計算？", "acceptedAnswer": {"@type": "Answer", "text": "Motel 休息費用由您負擔（通常 4 小時 NT$800–2,000，依等級），公關鐘點費 NT$1,500-2,500/小時另計。請在預約前確認所有費用。"}}, {"@type": "Question", "name": "Motel 裡可以抽菸或喝酒嗎？", "acceptedAnswer": {"@type": "Answer", "text": "大多數 Motel 室內禁止吸菸（含電子菸），喝酒需適量。正規 Motel 有消防法規限制，請遵守現場規定。"}}, {"@type": "Question", "name": "萬一在 Motel 發生糾紛怎麼辦？", "acceptedAnswer": {"@type": "Answer", "text": "立即聯繫歐巴傳播客服（LINE: @938nzmjr），公司會第一時間介入處理。嚴重情況請撥打 110 報警。"}}, {"@type": "Question", "name": "Motel 的隱私保障如何？", "acceptedAnswer": {"@type": "Answer", "text": "Motel 為獨立封閉空間，隱私性高於飯店。汽車旅館更是完全自助 check-in，無需面對櫃台，隱私保障最佳。"}}, {"@type": "Question", "name": "Motel 場合需要注意什麼禮節？", "acceptedAnswer": {"@type": "Answer", "text": "尊重公關的空間與意願，不要做出未經同意的肢體接觸。離開時將房間恢复基本整潔，這是基本的社交禮儀。"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://obaoba.online/"}, {"@type": "ListItem", "position": 2, "name": "汽車旅館安全", "item": "https://obaoba.online/motel_safe.html"}, {"@type": "ListItem", "position": 3, "name": "汽車旅館叫傳播安全嗎？私密空間派對注意事項", "item": "https://obaoba.online/motel_safe.html"}]}</script>
 
 <!-- CTA A/B Testing -->
@@ -138,20 +170,11 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     })(window, document, "clarity", "script", "ykmbmbct7c");
 </script>
 
-<!-- Google Ads tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-7950621899"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-7950621899');
-  </script>
 </head>
 <body class="antialiased selection:bg-neonPink selection:text-white relative">
 <div class="noise-overlay"></div>
     <div id="bg-canvas"></div>
     <div class="lens-flare"></div>
-
 
    <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單) -->
     <!-- Navbar 導覽列 (支援手機版佈局 + 下拉選單，已移除 glass-panel 避免截斷) -->
@@ -218,7 +241,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
                                 <span class="text-neonPink mt-0.5">✦</span> 傳播妹 vs 酒店小姐超完整比較！7大面向一次看懂
                             </a>
                             <a href="https://obaoba.online/suitable_female.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
-                                <span class="text-neonPink mt-0.5">✦</span> 公關、保三、VIP等級怎麼分？教你挑選最適合的女伴
+                                <span class="text-neonPink mt-0.5">✦</span> 一般傳播、高級傳播、小局、大局等級怎麼分？教你挑選最適合的女伴
                             </a>
                             <a href="https://obaoba.online/motel_safe.html" class="px-4 py-3.5 text-sm text-gray-200 hover:text-white hover:bg-white/10 rounded-xl transition-colors border-b border-white/5 leading-relaxed flex items-start gap-2">
                                 <span class="text-neonPink mt-0.5">✦</span> 汽車旅館叫傳播安全嗎？私密空間派對注意事項
@@ -262,7 +285,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
         </div>
     </nav>
 
-
     <!-- ========================================== -->
     <!-- 以下區塊為每篇文章需要替換的內容 (HERO + CONTENT) -->
     <!-- ========================================== -->
@@ -270,7 +292,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     <!-- Article Hero -->
     <header class="relative pt-32 pb-20 px-6 z-10 text-center border-b border-white/10">
     <div class="absolute inset-0 z-0">
-        <img alt="汽車旅館隱私保護" src="images/hero-motel-safe.jpg?v=3" loading="eager" fetchpriority="high" alt="傳播妹叫到汽旅" class="w-full h-full object-cover opacity-20 mix-blend-luminosity"/>
+        <img width="1024" height="1024" alt="汽車旅館隱私保護" src="/images/scene-motel.jpg" loading="eager" fetchpriority="high" alt="傳播妹叫到汽旅" class="w-full h-full object-cover opacity-20 mix-blend-luminosity"/>
         <div class="absolute inset-0 bg-gradient-to-t from-midnight to-transparent"></div>
     </div>
     <div class="relative z-10 max-w-4xl mx-auto mt-12">
@@ -285,7 +307,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     </div>
     
 <div class="my-8 rounded-2xl overflow-hidden">
-  <img alt="汽車旅館隱私保護" src="images/content-motel-safe.jpg" loading="lazy" fetchpriority="low" alt="汽車旅館隱私保護" class="w-full h-auto object-cover" //>
+  <img width="1024" height="1024" alt="汽車旅館隱私保護" src="/images/scene-motel.jpg" loading="lazy" fetchpriority="low" alt="汽車旅館隱私保護" class="w-full h-auto object-cover" //>
 </div>
 <h2>一、為什麼老司機偏愛汽旅派對？</h2>
     <p>比起 KTV 容易遇到熟人、包廂隔音差，汽車旅館（Motel）擁有絕對的隱私空間。高檔汽旅通常配備頂級 KTV 設備、大浴缸甚至私人泳池。在這裡叫傳播，女孩的穿著可以更大膽，互動也更加放鬆自然。</p>
@@ -391,9 +413,9 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
         <ul class="!mb-0">
             <li><strong>汽旅房費：</strong>NT$1,500-2,500（標準雙人房）</li>
             <li><strong>酒水零食：</strong>NT$500-1,000（可自備或汽旅加購）</li>
-            <li><strong>公關女孩 x2：</strong>NT$7,200（3 小時）</li>
-            <li><strong>保三女孩 x2：</strong>NT$9,000-10,800（3 小時）</li>
-            <li><strong>VIP 女孩 x2：</strong>NT$12,000-14,400（3 小時）</li>
+            <li><strong>公關女孩 x2：</strong>NT$9,000（3 小時）</li>
+            <li><strong>高級傳播女孩 x2：</strong>NT$10,800（3 小時）</li>
+            <li><strong>小局女孩 x2：</strong>NT$12,000（3 小時）</li>
         </ul>
         <p class="!mb-0 !mt-4"><strong>總預算參考：</strong>NT$9,200-17,900（視女孩等級而定）</p>
     </div>
@@ -437,8 +459,8 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     <ul>
         <li><strong>房費：</strong>NT$3,000-6,000（多人房型）</li>
         <li><strong>女孩人數：</strong>建議客人與女孩比例 2:1，例如 4 客人 + 2 女孩</li>
-        <li><strong>女孩費用：</strong>公關 NT$1,500/小時，保三 NT$1,800-2,000/小時，VIP NT$2,000-2,500/小時</li>
-        <li><strong>總預算：</strong>4 客人 + 2 保三女孩 = NT$9,000-12,000/3 小時</li>
+        <li><strong>女孩費用：</strong>一般傳播 NT$1,500/小時、高級傳播 NT$1,800/小時、小局 NT$2,000/小時</li>
+        <li><strong>總預算：</strong>4 客人 + 2 高級傳播女孩 = NT$10,800/3 小時</li>
     </ul>
 
     <h3>⚠️ 多人派對注意事項</h3>
@@ -554,10 +576,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
      );
     </script>
 
-
-
-
-
     <div class="faq-section">
   <h2 class="section-title">常見問題 FAQ</h2>
   <div class="faq-list">
@@ -576,7 +594,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     <span class="faq-q-text">Motel 費用怎麼計算？</span>
     <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
   </summary>
-  <p class="faq-a">Motel 休息費用由您負擔（通常 4 小時 NT$800–2,000，依等級），公關鐘點費 NT$1,200–2,500/小時另計。請在預約前確認所有費用。</p>
+  <p class="faq-a">Motel 休息費用由您負擔（通常 4 小時 NT$800–2,000，依等級），公關鐘點費 NT$1,500-2,500/小時另計。請在預約前確認所有費用。</p>
 </details>
 
 <details class="faq-item">
@@ -617,8 +635,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
 
   </div>
 </div>
-
-
 
 <!-- LINE CTA Section -->
 <section class="py-16 px-6 relative z-10">
@@ -750,7 +766,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
                         <li><a href="safety_privacy.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 安全與隱私完整指南</a></li>
                         <li><a href="can-touch-guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 互動尺度說明</a></li>
                         <li><a href="shoot_guide.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 打槍換人完全攻略</a></li>
-                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 公關等級與價格對照</a></li>
+                        <li><a href="companion-levels-2026.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 一般傳播與價格對照</a></li>
                         <li><a href="faq-all-in-one.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 常見問題 FAQ</a></li>
                         <li><a href="about-oppa.html" class="flex items-center gap-2 text-gray-400 hover:text-white hover:translate-x-1 transition-all duration-200"><span class="text-neonPink text-xs">&#9656;</span> 關於歐巴傳播</a></li>
                     </ul>
@@ -782,14 +798,6 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
     <!-- Neon bottom glow -->
     <div class="h-px bg-gradient-to-r from-transparent via-[#FF2DAF] via-[#7B2CFF] to-transparent shadow-[0_0_15px_rgba(123,44,255,0.4)]"></div>
 </footer>
-
-
-
-
-
-
-
-
 
     <!-- Scripts for Animations -->
     <script>
