@@ -446,9 +446,17 @@
 
 <!-- Sticky Bottom Bar -->
 <div id="stickyBar" class="fixed bottom-0 left-0 right-0 bg-[#0D0616]/95 backdrop-blur-xl border-t border-white/10 p-3 flex justify-center gap-3 z-40 opacity-0 translate-y-4 transition-all duration-300 pointer-events-none" style="display:none;">
-    <a href="https://line.me/R/ti/p/@938nzmjr" target="_blank" rel="noopener noreferrer" class="flex-1 max-w-xs flex items-center justify-center gap-2 py-3 rounded-full font-bold text-white text-sm transition-all hover:scale-105" style="background:#06C755;" onclick="gtag('event','LINE_click',{'event_category':'CTA','event_label':'sticky_bar'});if(typeof fbq!=='undefined'){fbq('trackCustom','LINE_click');}";"><iconify-icon icon="line-md:chat"></iconify-icon> LINE 預約</a>
-    <a href="tel:+886926656666" class="flex items-center justify-center gap-2 px-5 py-3 rounded-full font-bold border border-white/20 text-sm hover:border-neonPink transition-all" onclick="gtag('event','phone_click',{'event_category':'CTA','event_label':'sticky_bar'});if(typeof fbq!=='undefined'){fbq('trackCustom','phone_click');}";"><iconify-icon icon="ph:phone"></iconify-icon> 致電</a>
-</div>
+    <a href="https://line.me/R/ti/p/@938nzmjr" target="_blank" rel="noopener noreferrer" class="flex-1 max-w-xs flex items-center justify-center gap-2 py-3 rounded-full font-bold text-white text-sm transition-all hover:scale-105" style="background:#06C755;";"><iconify-icon icon="line-md:chat"></iconify-icon> LINE 預約</a>
+    <a href="tel:+886926656666" class="flex items-center justify-center gap-2 px-5 py-3 rounded-full font-bold border border-white/20 text-sm hover:border-neonPink transition-all";"><iconify-icon icon="ph:phone"></iconify-icon> 致電</a>
+</div><script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('#stickyBar a'):null;
+  if(!a)return;
+  var ev=a.textContent.indexOf('致電')>=0?'phone_click':'LINE_click';
+  if(typeof gtag==='function'){gtag('event',ev,{event_category:'CTA',event_label:'sticky_bar'});}
+  if(typeof fbq!=='undefined'){fbq('trackCustom',ev);}
+});
+</script>
 <script src="https://code.iconify.design/3/3.1.0/iconify.min.js" defer></script>
 
 <script>
