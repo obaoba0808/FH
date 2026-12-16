@@ -1,5 +1,5 @@
 /* 歐巴傳播 OBAOBA — Service Worker (PWA) */
-const CACHE = 'obaoba-v2';
+const CACHE = 'obaoba-v3';
 const CORE = [
   '/',
   '/index.html',
@@ -28,9 +28,9 @@ self.addEventListener('fetch', (e) => {
 
   // HTML 用 network-first，避免用戶看到過舊內容
   if (req.mode === 'navigate') {
-    e.respondWith(
-      fetch(req)
-        .then((res) => {
+      e.respondWith(
+        fetch(req, { cache: 'no-store' })
+          .then((res) => {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(req, copy));
           return res;
