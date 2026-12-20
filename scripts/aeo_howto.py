@@ -44,7 +44,7 @@ HOWTO = {
             ('現金結帳', '服務結束當場現金結帳。'),
         ],
     },
-    'first_time_called.html': {
+    'first-time-called.html': {
         'name': '第一次叫傳播流程',
         'description': '第一次叫傳播的預約與服務流程。',
         'steps': [
@@ -104,7 +104,7 @@ HOWTO = {
             ('確認付款方式', '全程現金結帳，不事前匯款。'),
         ],
     },
-    'taipei_agency_guide.html': {
+    'taipei-agency-guide.html': {
         'name': '如何挑選台北傳播公司',
         'description': '從合法性、透明度、評價挑選值得信任的傳播公司。',
         'steps': [
@@ -116,7 +116,7 @@ HOWTO = {
             ('試用體驗', '第一次可先試單，再決定是否回購。'),
         ],
     },
-    'motel_safe.html': {
+    'motel-safe.html': {
         'name': '汽車旅館叫傳播安全步驟',
         'description': 'Motel 傳播的安全注意事項與步驟。',
         'steps': [

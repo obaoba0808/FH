@@ -12,10 +12,10 @@ SITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 優先頁面（SEO 重點）
 PRIORITY = [
-    'index.html', 'pricing-guide-2026.html', 'how_much.html', 'safety-guide-2026.html',
+    'index.html', 'pricing-guide-2026.html', 'how-much.html', 'safety-guide-2026.html',
     'faq-all-in-one.html', 'about-oppa.html', 'booking-guide.html', 'first-time-2026.html',
     'newbie-guide-2026.html', 'tipping-guide-2026.html', 'venue-guide-2026.html',
-    'motel_safe.html', 'KTV_party.html', 'legality-guide.html', 'taipei_agency_guide.html',
+    'motel-safe.html', 'KTV-party.html', 'legality-guide.html', 'taipei-agency-guide.html',
 ]
 
 
