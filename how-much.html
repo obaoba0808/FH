@@ -839,13 +839,17 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
   </div>
 </section>
 <script>
-document.addEventListener('DOMContentLoaded', function () {
-  document.querySelectorAll('a[href^="tel:+886"]').forEach(function (a) {
-    if (a.getAttribute('href').indexOf('9266566666') === -1) {
-      a.setAttribute('href', 'tel:+886926656666');
-    }
-  });
-});
+(function () {
+  function fixTel() {
+    document.querySelectorAll('a[href^="tel:+886"]').forEach(function (a) {
+      if (a.getAttribute('href').indexOf('9266566666') === -1) {
+        a.setAttribute('href', 'tel:+886926656666');
+      }
+    });
+  }
+  fixTel();
+  window.addEventListener('load', fixTel);
+})();
 </script>
 </body>
 </html>
