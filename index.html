@@ -457,8 +457,8 @@ details[open] .plus{transform:rotate(45deg);color:var(--np)}
           <iconify-icon icon="mdi:calendar-check" class="text-xl"></iconify-icon> 立即預約
         </a>
         <a href="tel:+886926656666" class="px-9 py-4 rounded-full font-bold glass hover:border-neonPink/50 transition-colors inline-flex items-center gap-2">
-          <iconify-icon icon="mdi:phone" class="text-xl text-neonPink"></iconify-icon> 0926-656666
-        </a>
+                  <iconify-icon icon="mdi:phone" class="text-xl text-neonPink"></iconify-icon> 0926-656666
+                </a>
       </div>
       <p class="text-xs text-gray-500 mt-6">服務地址：241 新北市三重區福德里成功路104巷7-1號 · 24 小時營業</p>
     </div>
@@ -494,7 +494,7 @@ details[open] .plus{transform:rotate(45deg);color:var(--np)}
     <p class="text-gray-300 leading-relaxed mb-5">我們的服務是<b>陪伴與場合公關</b>，不是性交易；任何一方都不該把兩件事混在一起。個人資料只用於這次派遣，不對外揭露、不做名單行銷。<a href="/safety-guide-2026.html" class="text-neonPink font-bold hover:underline">安全須知</a>、<a href="/safety-privacy.html" class="text-neonPink font-bold hover:underline">隱私保護做法</a>、<a href="/legality-guide.html" class="text-neonPink font-bold hover:underline">八大行業與法律界線</a>三篇把該講的都講清楚，避免第一次接觸的人靠網路傳言判斷。</p>
 
     <div class="mt-9 pt-7 border-t border-white/10 flex flex-wrap gap-4">
-      <a href="https://line.me/R/ti/p/@938nzmjr" target="_blank" rel="noopener" class="btn-neon px-8 py-3.5 rounded-full font-bold inline-flex items-center gap-2"><iconify-icon icon="mdi:calendar-check" class="text-lg"></iconify-icon> LINE 詢問今晚時段</a>
+      <a href="https://line.me/R/ti/p/@938nzmjr" rel="noopener" class="btn-neon px-8 py-3.5 rounded-full font-bold inline-flex items-center gap-2"><iconify-icon icon="mdi:calendar-check" class="text-lg"></iconify-icon> LINE 詢問今晚時段</a>
       <a href="tel:+886926656666" class="px-8 py-3.5 rounded-full font-bold glass hover:border-neonPink/50 transition-colors inline-flex items-center gap-2"><iconify-icon icon="mdi:phone" class="text-lg text-neonPink"></iconify-icon> 0926-656666</a>
     </div>
   </div>
@@ -643,5 +643,14 @@ addEventListener('load',()=>{
 
     
 
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href^="tel:+886"]').forEach(function (a) {
+    if (a.getAttribute('href').indexOf('9266566666') === -1) {
+      a.setAttribute('href', 'tel:+886926656666');
+    }
+  });
+});
+</script>
 </body>
 </html>

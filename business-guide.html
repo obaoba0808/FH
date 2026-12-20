@@ -182,7 +182,7 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
             </a>
             
             <!-- 預約按鈕 -->
-            <a href="tel:+886926656666" class="btn-neon px-4 py-2 md:px-6 md:py-2.5 rounded-full font-bold text-sm tracking-wide transition-transform hover:scale-105 order-2 md:order-3" onclick="gtag('event', 'phone_click', {'event_category': 'CTA', 'event_label': 'Phone'});if(typeof fbq!=='undefined'){fbq('trackCustom','phone_click');}";">
+            <a href="tel:+886926656666" class="btn-neon px-4 py-2 md:px-6 md:py-2.5 rounded-full font-bold text-sm tracking-wide transition-transform hover:scale-105 order-2 md:order-3" onclick="gtag('event', 'phone_click', {'event_category': 'CTA', 'event_label': 'Phone'});if(typeof fbq!=='undefined'){fbq('trackCustom','phone_click');}">
                 預約 <span class="hidden sm:inline">0926-656666</span>
             </a>
 
@@ -707,6 +707,15 @@ src="https://www.facebook.com/tr?id=1377320045457011&ev=PageView&noscript=1"
         <li style="margin:0 0 8px;"><a href="taipei-banqiao.html" style="color:#C4B5FD;text-decoration:none;font-weight:600;">板橋傳播公司｜新北到府服務</a></li>
       </ul>
     </section>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href^="tel:+886"]').forEach(function (a) {
+    if (a.getAttribute('href').indexOf('9266566666') === -1) {
+      a.setAttribute('href', 'tel:+886926656666');
+    }
+  });
+});
+</script>
 </body>
 </html>
 

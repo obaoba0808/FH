@@ -702,6 +702,15 @@
         <li style="margin:0 0 8px;"><a href="taipei-banqiao.html" style="color:#C4B5FD;text-decoration:none;font-weight:600;">板橋傳播公司｜新北到府服務</a></li>
       </ul>
     </section>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href^="tel:+886"]').forEach(function (a) {
+    if (a.getAttribute('href').indexOf('9266566666') === -1) {
+      a.setAttribute('href', 'tel:+886926656666');
+    }
+  });
+});
+</script>
 </body>
 </html>
 
