@@ -1,5 +1,5 @@
 /* 歐巴傳播 OBAOBA — Service Worker (PWA) */
-const CACHE = 'obaoba-v7';
+const CACHE = 'obaoba-v8';
 const CORE = [
   '/',
   '/index.html',
