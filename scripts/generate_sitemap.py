@@ -41,12 +41,15 @@ pages = [p for p in pages if p not in EXCLUDE]
 
 today = datetime.now().strftime('%Y-%m-%d')
 
+def lastmod_for(p):
+    return datetime.fromtimestamp(os.path.getmtime(p)).strftime('%Y-%m-%d')
+
 lines = ['<?xml version="1.0" encoding="UTF-8"?>']
 lines.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
 lines.append('  <!-- 首頁 -->')
 lines.append('  <url>')
 lines.append('    <loc>https://obaoba.online/</loc>')
-lines.append(f'    <lastmod>{today}</lastmod>')
+lines.append(f'    <lastmod>{lastmod_for("index.html")}</lastmod>')
 lines.append('    <changefreq>weekly</changefreq>')
 lines.append('    <priority>1.0</priority>')
 lines.append('  </url>')
@@ -57,7 +60,7 @@ for p in pages:
     priority = PRIORITY.get(p, '0.7')
     lines.append('  <url>')
     lines.append(f'    <loc>https://obaoba.online/{p}</loc>')
-    lines.append(f'    <lastmod>{today}</lastmod>')
+    lines.append(f'    <lastmod>{lastmod_for(p)}</lastmod>')
     lines.append('    <changefreq>monthly</changefreq>')
     lines.append(f'    <priority>{priority}</priority>')
     lines.append('  </url>')
