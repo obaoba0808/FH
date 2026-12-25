@@ -19,8 +19,10 @@ os.chdir(SITE_DIR)
 # 排除的頁面
 EXCLUDE = {
     'b1xb689gu3wgchds0j20dytklnhzda.html',  # FB 驗證檔
-    'google1798bed44632c997.html',          # Google 驗證檔
-    'pricing-guide-2026.html',              # noindex 轉址頁（已整併至 how_much）
+    'google9a752659dccb2d6f.html',           # Google 驗證檔（不收 sitemap）
+    'google1798bed44632c997.html',            # Google 驗證檔
+    'KTV_party.html',                        # noindex 轉址樁
+    'pricing-guide-2026.html',                # noindex 轉址頁（已整併至 how-much）
 }
 
 # 優先級設定
